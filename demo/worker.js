@@ -1,0 +1,1 @@
+import{m as n}from"./inpage.js";import"../assets/preload-helper-Bhs-F0oV.js";import"../assets/chunk-VBDAOXYI-Ar7d1yTR.js";const m=n(),p=self;p.onconnect=s=>{const o=s.ports[0];o.onmessage=t=>{m(t.data).then(e=>o.postMessage(e))}};
