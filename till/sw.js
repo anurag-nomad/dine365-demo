@@ -1,8 +1,8 @@
 // The POS service worker: keeps the app itself on the device, so a till can be opened or reloaded
 // with no connection (ADR-002 stage 5). The build fills in FILES and VERSION (see vite.config.ts).
 // It never touches the API (/pos, /terminal): what the till does offline is the app's own business.
-const VERSION = 'e10c96089e44';
-const FILES = ["/assets/client-CmHMkgbs.js","/assets/index-5n-Ku0Tr.css","/assets/index-DkP3WZzN.js","/assets/plus-jakarta-sans-latin-ext-wght-normal-DmpS2jIq.woff2","/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2","/assets/plus-jakarta-sans-vietnamese-wght-normal-qRpaaN48.woff2","/assets/preload-helper-N8i69Xbc.js","/assets/syne-greek-wght-normal-5tOOQDeJ.woff2","/assets/syne-latin-ext-wght-normal-JjI8ZrW1.woff2","/assets/syne-latin-wght-normal-BVsvWWA4.woff2","/icon.svg","/index.html","/manifest.webmanifest"];
+const VERSION = '703f64609e88';
+const FILES = ["/assets/client-CmHMkgbs.js","/assets/index-BY0Dm5K1.css","/assets/index-CqkjKG6h.js","/assets/plus-jakarta-sans-latin-ext-wght-normal-DmpS2jIq.woff2","/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2","/assets/plus-jakarta-sans-vietnamese-wght-normal-qRpaaN48.woff2","/assets/preload-helper-N8i69Xbc.js","/assets/syne-greek-wght-normal-5tOOQDeJ.woff2","/assets/syne-latin-ext-wght-normal-JjI8ZrW1.woff2","/assets/syne-latin-wght-normal-BVsvWWA4.woff2","/icon.svg","/index.html","/manifest.webmanifest"];
 const CACHE = `dine365-pos-${VERSION}`;
 const PAGE_WAIT_MS = 3000;
 
